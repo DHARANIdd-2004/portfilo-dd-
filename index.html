@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DHARANI DHARAN Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="system.css">
+</head>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">PORTFOLIO</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#internship">Internship</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-circle"></div>
+  <div class="hero-bg-circle"></div>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-tag">Available for Opportunities</div>
+      <h3 class="hero-name">DHARANI DHARAN V</h3>
+      <div class="hero-title">// Telecommunications Engineer & Software Developer</div>
+      <p class="hero-bio">
+        Passionate developer with a background in Electronics and Communication Engineering, 
+        building smart digital solutions by combining hardware knowledge with modern full-stack technologies.
+
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <div class="photo-frame">
+        <div class="photo-placeholder" id="photoDisplay">
+          <img src="profile.jpg" alt="Profile Photo" class="profile-photo">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Get to Know Me</span>
+      <h2 class="section-title">About Myself</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          Hello! I'm <strong style="color:var(--white)">DHARANI DHARAN V</strong>, a passionate Electronics and Communication Engineering graduate and Full Stack Developer
+           based in Chennai. I specialize in building smart and user-friendly applications by combining my knowledge of electronics with modern web technologies.
+        </p>
+       
+        <p>
+          When I’m not coding, I focus on improving my technical skills and working on creative projects. 
+          I am actively seeking opportunities where I can contribute, grow, and build impactful solutions.
+        </p>
+        <div class="stats-row">
+          <div class="stat">
+            <span class="stat-num">5+</span>
+            <span class="stat-label">Projects Done</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">5+</span>
+            <span class="stat-label">Internships</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">8+</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-highlights reveal">
+        <div class="highlight-card">
+          <div class="highlight-icon">💡</div>
+          <div>
+            <h4>Problem Solver</h4>
+            <p>I enjoy tackling complex challenges and turning them into simple, elegant solutions.</p>
+          </div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon">🚀</div>
+          <div>
+            <h4>Fast Learner</h4>
+            <p>I quickly adapt to new technologies and environments, always staying ahead of the curve.</p>
+          </div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon">🤝</div>
+          <div>
+            <h4>Team Player</h4>
+            <p>I thrive in collaborative settings and love contributing to team success.</p>
+          </div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon">🎯</div>
+          <div>
+            <h4>Goal Oriented</h4>
+            <p>Focused on delivering high-quality results on time and exceeding expectations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Academic Background</span>
+      <h2 class="section-title">Education</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="edu-timeline">
+
+      <div class="edu-item reveal">
+        <div class="edu-year">2022 – 2026</div>
+        <div class="edu-card">
+          <div class="edu-degree">Bachelor of Engineering – Electronics and Communication Engineering</div>
+          <div class="edu-school">S A Engineering College, Chennai, Tamil Nadu</div>
+          <div class="edu-details">CGPA: 7.8 · Specialization in Embedded Systems, Internet of Things, Full Stack Development</div>
+          <span class="edu-badge">Graduated</span>
+        </div>
+      </div>
+
+      <div class="edu-item reveal">
+        <div class="edu-year">2021 – 2022</div>
+        <div class="edu-card">
+          <div class="edu-degree">Higher Secondary Certificate (12th)</div>
+          <div class="edu-school">St.Joseph's Matriculation Higher Secondary School</div>
+          <div class="edu-details">Percentage: 69% · Stream: Computer Science with Mathematics</div>
+          <span class="edu-badge">First Class</span>
+        </div>
+      </div>
+
+      <div class="edu-item reveal">
+        <div class="edu-year">2019 – 2020</div>
+        <div class="edu-card">
+          <div class="edu-degree">Secondary School Certificate (10th)</div>
+          <div class="edu-school">St.Joseph's Matriculation Higher Secondary School</div>
+          <div class="edu-details">Percentage: 87% · State Board</div>
+          <span class="edu-badge">Distinction</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">What I Know</span>
+      <h2 class="section-title">Skills & Technologies</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-category reveal">
+        <div class="skill-cat-header">
+          <span class="skill-cat-icon">🖥️</span>
+          <span class="skill-cat-title">Frontend Development</span>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">React.js</span>
+          <span class="skill-tag">Angular.js</span>
+          <span class="skill-tag">Tailwind CSS</span>
+          <span class="skill-tag">Bootstrap</span>
+        </div>
+      </div>
+      <div class="skill-category reveal">
+        <div class="skill-cat-header">
+          <span class="skill-cat-icon">⚙️</span>
+          <span class="skill-cat-title">Backend Development</span>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag secondary">Node.js</span>
+          <span class="skill-tag secondary">MongoDB</span>
+          <span class="skill-tag secondary">MySQL</span>
+          <span class="skill-tag secondary">REST API</span>
+          <span class="skill-tag secondary">Express.js</span>
+        </div>
+      </div>
+      <div class="skill-category reveal">
+        <div class="skill-cat-header">
+          <span class="skill-cat-icon">🗄️</span>
+          <span class="skill-cat-title">Internet of Things</span>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag">Arduino</span>
+          <span class="skill-tag">Thingspeak</span>
+          <span class="skill-tag secondary">Raspberry Pi</span>
+          <span class="skill-tag secondary">Sensors</span>
+        </div>
+      </div>
+
+
+      <div class="skill-category reveal">
+        <div class="skill-cat-header">
+          <span class="skill-cat-icon">🕹️</span>
+          <span class="skill-cat-title">Programming logic controller</span>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag">RSlogix 5000</span>
+          <span class="skill-tag">Basic Ladder Diagram</span>
+          <span class="skill-tag secondary">Basic Gate concept</span>
+          
+        </div>
+      </div>
+
+ <div class="skill-category reveal">
+        <div class="skill-cat-header">
+          <span class="skill-cat-icon">📟</span>
+          <span class="skill-cat-title">Embedded systems</span>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag">C programming</span>
+          <span class="skill-tag">Basic electronics devices</span>
+          <span class="skill-tag secondary">Solidring</span>
+          
+        </div>
+      </div>
+
+
+      <div class="skill-category reveal">
+        <div class="skill-cat-header">
+          <span class="skill-cat-icon">🛠️</span>
+          <span class="skill-cat-title">Tools & Others</span>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag">Git & GitHub</span>
+          <span class="skill-tag">Microsoft Office</span>
+          <span class="skill-tag">VS Code</span>
+          <span class="skill-tag secondary">Tally prime</span>
+          <span class="skill-tag secondary">Postman</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTERNSHIP -->
+<section id="internship">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Real-World Training</span>
+      <h2 class="section-title">Internship Experience</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="internship-grid">
+
+      <div class="intern-card reveal">
+        <div class="intern-img-placeholder" id="intern1Display">
+          <img src="nsic.png" alt="NSIC Internship" class="intern-photo">
+        </div>
+        
+        <div class="intern-body">
+          <div class="intern-company">National Small Industries Corporation Technical Services Centre</div>
+          <div class="intern-role"> Programmable logic controller</div>
+          <div class="intern-duration">📅 Jun 2024 – Jun 2024 · 1 week</div>
+          <div class="intern-desc">
+            Completed a one-week internship at NSIC, where I gained hands-on experience in 
+creating attractive and functional plc ladder circuit. And I made a Traffic light control system using RSlogix 5000 software.
+          </div>
+          <div class="intern-tags">
+            <span class="intern-tag">Rslogix 500</span>
+            <span class="intern-tag">Ladder Diagram</span>
+            <span class="intern-tag">PLC Programming</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="intern-card reveal">
+        <div class="intern-img-placeholder" id="intern1Display">
+          <img src="nsic.png" alt="NSIC Internship" class="intern-photo">
+        </div>
+          <div class="intern-company">National Small Industries Corporation Technical Services Centre</div>
+          <div class="intern-role"> Embedded system</div>
+          <div class="intern-duration">📅 Dec 2024 – Dec 2024 · 1 Week</div>
+          <div class="intern-desc">
+            Completed a one-week internship at NSIC, where I gained hands-on experience in 
+creating attractive and functional of basic electronics and microcontroller processors
+          </div>
+          <div class="intern-tags">
+            <span class="intern-tag">Embedded Systems</span>
+            <span class="intern-tag">Microcontroller</span>
+            <span class="intern-tag">C Programming</span>
+          </div>
+        </div>
+
+<div class="intern-card reveal">
+        <div class="intern-img-placeholder" id="intern1Display">
+          <img src="msme.png" alt="MSME Internship" class="intern-photo">
+        </div>
+          <div class="intern-company">MSME Development Institute - Guindy</div>
+          <div class="intern-role">  Internet of things </div>
+          <div class="intern-duration">📅 Dec 2024 – Feb 2025 · 2 Months</div>
+          <div class="intern-desc">
+            Completed a six-week internship at MSME, where I gained hands-on experience in 
+creating attractive and functional of Arduino, sensors, Thingspeak ,Successfully 
+designed and developed a mini project during the internship.
+          </div>
+          <div class="intern-tags">
+            <span class="intern-tag">Arduino IDE</span>
+            <span class="intern-tag">C Programming</span>
+            <span class="intern-tag">Thingspeak</span>
+            <span class="intern-tag">Sensor Integration</span>
+            <span class="intern-tag">Raspberry Pi</span>
+           
+          </div>
+        </div>
+
+<div class="intern-card reveal">
+        <div class="intern-img-placeholder" id="intern1Display">
+          <img src="edu.png" alt="EDU TANTR Internship" class="intern-photo">
+        </div>
+          <div class="intern-company">EDU TANTR Institute - Bengaluru</div>
+          <div class="intern-role">  Full Stack Developer {MERN} </div>
+          <div class="intern-duration">📅 May 2025 – Jul 2025 · 3 Months</div>
+          <div class="intern-desc">
+            Completed a 3 month remote internship at Edu Tantr as a MERN Stack Developer, 
+            gaining hands-on experience in building modern web applications and successfully designing and deploying a full-stack project.
+          </div>
+          <div class="intern-tags">
+            <span class="intern-tag">MongoDB</span>
+            <span class="intern-tag">Express.js</span>
+            <span class="intern-tag">React</span>
+            <span class="intern-tag">Node.js</span>
+          </div>
+        </div>
+
+        <div class="intern-card reveal">
+        <div class="intern-img-placeholder" id="intern1Display">
+          <img src="l&t.png" alt="L&T Internship" class="intern-photo">
+        </div>
+          <div class="intern-company">L&T Technology Services - Chennai</div>
+          <div class="intern-role">ISD dempartment </div>
+          <div class="intern-duration">📅 Jun 2025 – Jul 2025 · 1 Months</div>
+          <div class="intern-desc">
+            Software Development Intern L&T Technology Services – Chennai 
+Contributed as a Full Stack Developer using Angular, MySQL, REST APIs, Swagger, 
+and Postman , Built the L&T Requirement Material System and a personal Recipe 
+Maker App with Angular frontend.
+          </div>
+          <div class="intern-tags">
+            <span class="intern-tag">MySQL</span>
+            <span class="intern-tag">Express.js</span>
+            <span class="intern-tag">Angular.js</span>
+            <span class="intern-tag">Node.js</span>
+            <span class="intern-tag">REST API</span>
+            <span class="intern-tag">Swagger</span>
+            <span class="intern-tag">Postman</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Work History</span>
+      <h2 class="section-title">Experience</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="exp-list">
+
+      <div class="exp-card reveal">
+        <div>
+          <div class="exp-company">Self-Employed</div>
+          <div class="exp-title">Web Developer</div>
+          <div class="exp-desc">
+            Designed and developed websites for 3+ clients across various sectors. Handled
+            end-to-end development including requirements gathering, design, coding, deployment, and
+            maintenance. Delivered projects on time and within budget.
+          </div>
+          <div class="exp-skills">
+            <span class="exp-skill">React</span>
+            <span class="exp-skill">HTML</span>
+            <span class="exp-skill">CSS</span>
+            <span class="exp-skill">Client Management</span>
+            <span class="exp-skill">JavaScript</span>
+            <span class="exp-skill">Portfolio</span>
+          </div>
+        </div>
+        <div class="exp-duration">2025 – Present</div>
+      </div>
+
+      <div class="exp-card reveal">
+        <div>
+          <div class="exp-company">Marketing Sales Manager</div>
+          <div class="exp-title">Saravana Traders</div>
+          <div class="exp-desc">
+            During my time at Saravan Traders, I handled invoicing and accounting using Tally Prime, managed financial records, 
+            and contributed to business growth by generating leads and marketing products through IndiaMART.
+          </div>
+          <div class="exp-skills">
+            <span class="exp-skill">Sales</span>
+            <span class="exp-skill">Tally Prime</span>
+            <span class="exp-skill">Marketing</span>
+          </div>
+        </div>
+        <div class="exp-duration">2026</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">What I've Built</span>
+      <h2 class="section-title">My Projects</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-img-wrap">
+          <div class="project-img-placeholder" id="proj1Display">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+            </svg>
+          
+            <img src="to do list.png" alt="To Do List App" class="project-photo">
+          </div>
+          <input type="file" id="proj1Input" accept="image/*" style="display:none" onchange="loadProjectImg(this,'proj1Display')">
+          <div class="project-overlay"></div>
+          <span class="project-badge">Featured</span>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">App-Development[TO DO List]</h3>
+          <p class="project-desc">
+             This project involves creating an Android application that allows users to add, view, and delete tasks, typically storing them in a 
+             local database like Room for persistence!.
+          </p>
+          <div class="project-footer">
+            <div class="project-tech">
+              <span>App studio</span><span>Java</span>
+            </div>
+            <a href="https://github.com/DHARANIdd-2004/to-do" target="_blank" class="project-link">View →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-img-wrap">
+          <div class="project-img-placeholder" id="proj2Display">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+            </svg>
+           <img src="auto.png" alt="Automatically Certificate Generation" class="project-photo">
+          </div>
+          <input type="file" id="proj2Input" accept="image/*" style="display:none" onchange="loadProjectImg(this,'proj2Display')">
+          <div class="project-overlay"></div>
+          <span class="project-badge">MATLAB</span>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Automatically_Certificate_Generation</h3>
+          <p class="project-desc">
+            This project focuses on developing a MATLAB-based system to automate the creation of < personalized certificates, 
+            significantly streamlining the process for events, courses, or achievements. The core functionality will involve reading participant data, likely from external files like Excel or CSV, and merging this information onto a user-defined certificate template image!.
+          </p>
+          <div class="project-footer">
+            <div class="project-tech">
+              <span>MATLAB</span><span>Excel</span>
+            </div>
+            <a href="https://github.com/DHARANIdd-2004/Automatically_Certificate_Generation_MATLAB" class="project-link">View →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-img-wrap">
+          <div class="project-img-placeholder" id="proj3Display">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+            </svg>
+            <img src="smart.png" alt="Smart Shopping Trolley" class="project-photo">
+          </div>
+          <input type="file" id="proj3Input" accept="image/*" style="display:none" onchange="loadProjectImg(this,'proj3Display')">
+          <div class="project-overlay"></div>
+          <span class="project-badge">RFID</span>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Smart_Shopping Trolley</h3>
+          <p class="project-desc">
+            this project aims to reduce the average time spent by the customer at the shopping mall by implementing automatic billing 
+            system using RFID technology!
+          </p>
+          <div class="project-footer">
+            <div class="project-tech">
+              <span>RFID</span><span>C++</span>
+            </div>
+            <a href="https://github.com/DHARANIdd-2004/smart/tree/main" class="project-link">View →</a>
+          </div>
+        </div>
+      </div>
+
+<div class="project-card reveal">
+        <div class="project-img-wrap">
+          <div class="project-img-placeholder" id="proj3Display">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+            </svg>
+            <img src="antenna.png" alt="Design of an Low SAR2x2 Array Structure for Portable Disaster Relief Devices" class="project-photo">
+          </div>
+          <input type="file" id="proj3Input" accept="image/*" style="display:none" onchange="loadProjectImg(this,'proj3Display')">
+          <div class="project-overlay"></div>
+          <span class="project-badge">ANTENNA - CST</span>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Design of an Low SAR2x2 Array Structure for Portable Disaster Relief Devices</h3>
+          <p class="project-desc">
+            This low SAR 2×2 array antenna was designed to provide safe, efficient, and reliable wireless communication for portable disaster relief devices by 
+            minimizing radiation exposure while maintaining strong signal performance in emergency situations.
+          </p>
+          <div class="project-footer">
+            <div class="project-tech">
+              <span>ANTENNA</span><span>Gustav voxel model</span><span>ARRAY</span><span>Portable Disaster Relief Devices</span><span>CST</span>
+            </div>
+            <a href="https://github.com/DHARANIdd-2004/Design-of-an-Low-SAR-2-2-Array-Structure-for-Portable-Disaster-Relief-Devices" class="project-link">View →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Milestones</span>
+      <h2 class="section-title">Achievements</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="achievements-grid">
+      <
+      <div class="achievement-card reveal">
+        <span class="achievement-icon">🎓</span>
+        <div class="achievement-title">Academic NPTEL CERTIFICATE</div>
+        <div class="achievement-desc">Achieved NPTEL certifications in two subjects, showcasing my ability to acquire in-depth knowledge from nationally recognized academic programs.</div>
+        <span class="achievement-year">2023, 2024</span>
+      </div>
+      
+      <div class="achievement-card reveal">
+        <span class="achievement-icon">🌟</span>
+        <div class="achievement-title">TCS NQT</div>
+        <div class="achievement-desc">Achieved a score above 60% in the TCS NQT, earning an official scorecard and eligibility for placement opportunities.</div>
+        <span class="achievement-year">2023 – Present</span>
+      </div>
+      
+      <div class="achievement-card reveal">
+        <span class="achievement-icon">📢</span>
+        <div class="achievement-title">IEEE JOURNEL Paper Presentation</div>
+        <div class="achievement-desc">Published and Presented a research paper at ICCSP 2026, highlighting my ability to analyze, develop, and communicate technical solutions,in international conference.</div>
+        <span class="achievement-year">2026</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Let's Connect</span>
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="contact-wrapper">
+      <p class="contact-intro reveal">
+        Whether you have an opportunity, a project idea, or just want to say hello — my inbox is
+        always open. I'll do my best to get back to you!
+      </p>
+      <div class="contact-cards reveal">
+        <a href="dd2690562@gmail.com" class="contact-card">
+          <span class="contact-card-icon">📧</span>
+          <span class="contact-card-label">Email</span>
+          <span class="contact-card-val">dd2690562@gmail.com</span>
+        </a>
+        <a href="tel:+917200450583" class="contact-card">
+          <span class="contact-card-icon">📱</span>
+          <span class="contact-card-label">Phone</span>
+          <span class="contact-card-val">+91 7200450583</span>
+        </a>
+        <a href="https://www.linkedin.com/in/dharani-dharan01/" target="_blank" class="contact-card">
+          <span class="contact-card-icon">💼</span>
+          <span class="contact-card-label">LinkedIn</span>
+          <span class="contact-card-val">linkedin</span>
+        </a>
+        <a href="https://github.com/DHARANIdd-2004/dharani-dharan" target="_blank" class="contact-card">
+          <span class="contact-card-icon">🐙</span>
+          <span class="contact-card-label">GitHub</span>
+          <span class="contact-card-val">github.com</span>
+        </a>
+      </div>
+      <div class="contact-form reveal">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="">
+          </div>
+          <div class="form-group">
+            <label>Your Email</label>
+            <input type="email" placeholder="">
+          </div>
+        </div>
+        <div class="form-group" style="margin-bottom:1rem">
+          <label>Subject</label>
+          <input type="text" placeholder="Job Opportunity / Project Collaboration...">
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Tell me about your project or opportunity..."></textarea>
+        </div>
+        <button class="form-submit" onclick="handleSubmit()">Send Message ✈</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Designed & Built with  by <span>"DHARANI DHARAN "</span> · 2025</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
